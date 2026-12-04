@@ -1,0 +1,17 @@
+{
+  "name": "ctm-rl-rs",
+  "private": true,
+  "description": "Simulador CTM e Dueling DDQN para desobstrução da malha federal do RS",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "monitor": "node simulador/monitor.js",
+    "reset": "node simulador/reset.js",
+    "train:0": "node simulador/train.js 0 2400",
+    "train:1": "node simulador/train.js 1 2400",
+    "select": "node simulador/select.js",
+    "scan": "node simulador/scan.js",
+    "valref": "node simulador/valref.js"
+  }
+}
